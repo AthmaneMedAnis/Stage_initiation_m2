@@ -5,3 +5,5 @@ doc/
 *.parquet
 .vscode
 *dummy*
+*.tex
+*.pdf
